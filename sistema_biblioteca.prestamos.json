@@ -1,0 +1,255 @@
+[{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d1"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83dd"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e430c"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-06-15T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-06-29T00:00:00.000Z"
+  },
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d2"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83de"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e430e"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-06-16T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-06-30T00:00:00.000Z"
+  },
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d3"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83df"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4310"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-06-17T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-07-01T00:00:00.000Z"
+  },
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d4"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e0"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4313"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-06-18T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-07-02T00:00:00.000Z"
+  },
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d5"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e1"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4318"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-06-19T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-07-03T00:00:00.000Z"
+  },
+  "estado": "activo"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d6"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e2"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e430d"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-05-10T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-05-24T00:00:00.000Z"
+  },
+  "fecha_devolucion": {
+    "$date": "2026-05-20T00:00:00.000Z"
+  },
+  "estado": "devuelto"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d7"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e3"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e430f"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-05-11T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-05-25T00:00:00.000Z"
+  },
+  "fecha_devolucion": {
+    "$date": "2026-05-23T00:00:00.000Z"
+  },
+  "estado": "devuelto"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d8"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e4"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4311"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-05-12T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-05-26T00:00:00.000Z"
+  },
+  "fecha_devolucion": {
+    "$date": "2026-05-24T00:00:00.000Z"
+  },
+  "estado": "devuelto"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6d9"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e5"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4314"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-05-13T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-05-27T00:00:00.000Z"
+  },
+  "fecha_devolucion": {
+    "$date": "2026-05-25T00:00:00.000Z"
+  },
+  "estado": "devuelto"
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6da"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e6"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4315"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-04-15T00:00:00.000Z"
+  },
+  "estado": "vencido",
+  "multa": {
+    "monto": 5,
+    "motivo": "Retraso en devolución",
+    "fecha_generacion": {
+      "$date": "2026-04-16T00:00:00.000Z"
+    },
+    "estado": "pendiente"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6db"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83dd"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e4316"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-04-02T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-04-16T00:00:00.000Z"
+  },
+  "estado": "vencido",
+  "multa": {
+    "monto": 3.5,
+    "motivo": "Retraso en devolución",
+    "fecha_generacion": {
+      "$date": "2026-04-17T00:00:00.000Z"
+    },
+    "estado": "pendiente"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0ba9518a80d84c63c6dc"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83de"
+  },
+  "copia_id": {
+    "$oid": "6a3b06c70f535473be5e431b"
+  },
+  "fecha_prestamo": {
+    "$date": "2026-04-03T00:00:00.000Z"
+  },
+  "fecha_limite": {
+    "$date": "2026-04-17T00:00:00.000Z"
+  },
+  "estado": "vencido",
+  "multa": {
+    "monto": 4,
+    "motivo": "Retraso en devolución",
+    "fecha_generacion": {
+      "$date": "2026-04-18T00:00:00.000Z"
+    },
+    "estado": "pagada",
+    "fecha_pago": {
+      "$date": "2026-04-20T00:00:00.000Z"
+    }
+  }
+}]

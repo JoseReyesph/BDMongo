@@ -1,0 +1,176 @@
+[{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc071"
+  },
+  "titulo": "Don Quijote de la Mancha",
+  "autor": "Miguel de Cervantes",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Planeta",
+    "pais": "España"
+  },
+  "categorias": [
+    "Novela",
+    "Clasico"
+  ],
+  "anio_publicacion": 1605,
+  "descripcion": "Obra clásica de la literatura española.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc072"
+  },
+  "titulo": "Cien años de soledad",
+  "autor": "Gabriel Garcia Marquez",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Sudamericana",
+    "pais": "Argentina"
+  },
+  "categorias": [
+    "Novela",
+    "Realismo Magico"
+  ],
+  "anio_publicacion": 1967,
+  "descripcion": "Historia de la familia Buendía en Macondo.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc073"
+  },
+  "titulo": "Harry Potter y la Piedra Filosofal",
+  "autor": "J.K. Rowling",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Salamandra",
+    "pais": "España"
+  },
+  "categorias": [
+    "Fantasia",
+    "Aventura"
+  ],
+  "anio_publicacion": 1997,
+  "descripcion": "Primer libro de la saga Harry Potter.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc074"
+  },
+  "titulo": "El Principito",
+  "autor": "Antoine de Saint-Exupery",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Emece",
+    "pais": "Argentina"
+  },
+  "categorias": [
+    "Infantil",
+    "Filosofia"
+  ],
+  "anio_publicacion": 1943,
+  "descripcion": "Relato poético con enseñanzas sobre la vida.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc075"
+  },
+  "titulo": "La Odisea",
+  "autor": "Homero",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Gredos",
+    "pais": "España"
+  },
+  "categorias": [
+    "Epica",
+    "Clasico"
+  ],
+  "anio_publicacion": -700,
+  "descripcion": "Viaje de Odiseo de regreso a Ítaca.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc076"
+  },
+  "titulo": "Romeo y Julieta",
+  "autor": "William Shakespeare",
+  "idioma": "Ingles",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Penguin Classics",
+    "pais": "Reino Unido"
+  },
+  "categorias": [
+    "Drama",
+    "Romance"
+  ],
+  "anio_publicacion": 1597,
+  "descripcion": "Tragedia romántica ambientada en Verona.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc077"
+  },
+  "titulo": "El Señor de los Anillos",
+  "autor": "J.R.R. Tolkien",
+  "idioma": "Ingles",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Minotauro",
+    "pais": "España"
+  },
+  "categorias": [
+    "Fantasia",
+    "Aventura"
+  ],
+  "anio_publicacion": 1954,
+  "descripcion": "Épica aventura en la Tierra Media.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b042badb9bc5813fbc078"
+  },
+  "titulo": "Cronica de una muerte anunciada",
+  "autor": "Gabriel Garcia Marquez",
+  "idioma": "Español",
+  "estado": "activo",
+  "editorial": {
+    "nombre": "Norma",
+    "pais": "Colombia"
+  },
+  "categorias": [
+    "Novela",
+    "Drama"
+  ],
+  "anio_publicacion": 1981,
+  "descripcion": "Relato sobre un crimen anunciado por todo un pueblo.",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+}]

@@ -1,0 +1,140 @@
+[{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83dd"
+  },
+  "carnet": "IS2024001",
+  "nombre": "Juan Perez",
+  "telefono": "7001-0001",
+  "email": "[juan.perez@gmail.com](mailto:juan.perez@gmail.com)",
+  "direccion": "La Union",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83de"
+  },
+  "carnet": "IS2024002",
+  "nombre": "Maria Lopez",
+  "telefono": "7001-0002",
+  "email": "[maria.lopez@gmail.com](mailto:maria.lopez@gmail.com)",
+  "direccion": "San Miguel",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83df"
+  },
+  "carnet": "IS2024003",
+  "nombre": "Carlos Hernandez",
+  "telefono": "7001-0003",
+  "email": "[carlos.hernandez@gmail.com](mailto:carlos.hernandez@gmail.com)",
+  "direccion": "Usulutan",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e0"
+  },
+  "carnet": "IS2024004",
+  "nombre": "Ana Martinez",
+  "telefono": "7001-0004",
+  "email": "[ana.martinez@gmail.com](mailto:ana.martinez@gmail.com)",
+  "direccion": "La Union",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e1"
+  },
+  "carnet": "IS2024005",
+  "nombre": "Luis Rodriguez",
+  "telefono": "7001-0005",
+  "email": "[luis.rodriguez@gmail.com](mailto:luis.rodriguez@gmail.com)",
+  "direccion": "San Salvador",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e2"
+  },
+  "carnet": "IS2024006",
+  "nombre": "Sofia Ramirez",
+  "telefono": "7001-0006",
+  "email": "[sofia.ramirez@gmail.com](mailto:sofia.ramirez@gmail.com)",
+  "direccion": "La Union",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e3"
+  },
+  "carnet": "IS2024007",
+  "nombre": "Miguel Flores",
+  "telefono": "7001-0007",
+  "email": "[miguel.flores@gmail.com](mailto:miguel.flores@gmail.com)",
+  "direccion": "Morazan",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e4"
+  },
+  "carnet": "IS2024008",
+  "nombre": "Valeria Gomez",
+  "telefono": "7001-0008",
+  "email": "[valeria.gomez@gmail.com](mailto:valeria.gomez@gmail.com)",
+  "direccion": "San Miguel",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e5"
+  },
+  "carnet": "IS2024009",
+  "nombre": "Daniel Castro",
+  "telefono": "7001-0009",
+  "email": "[daniel.castro@gmail.com](mailto:daniel.castro@gmail.com)",
+  "direccion": "La Union",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e6"
+  },
+  "carnet": "IS2024010",
+  "nombre": "Fernanda Cruz",
+  "telefono": "7001-0010",
+  "email": "[fernanda.cruz@gmail.com](mailto:fernanda.cruz@gmail.com)",
+  "direccion": "Usulutan",
+  "estado": "activo",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+}]

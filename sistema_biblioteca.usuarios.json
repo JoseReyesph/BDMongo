@@ -1,0 +1,39 @@
+[{
+  "_id": {
+    "$oid": "6a3afec9556423a4673718fe"
+  },
+  "nombre": "Alejandro Cruz",
+  "email": "[alejandro@gmail.com](mailto:alejandro@gmail.com)",
+  "password": "admin123",
+  "rol": "administrador",
+  "estado": "activo",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3afec9556423a4673718ff"
+  },
+  "nombre": "Esau Martinez",
+  "email": "[esau@gmail.com](mailto:esau@gmail.com)",
+  "password": "gestion123",
+  "rol": "gestion",
+  "estado": "activo",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3afec9556423a467371900"
+  },
+  "nombre": "Bryan Bonilla",
+  "email": "[bryan@gmail.com](mailto:bryan@gmail.com)",
+  "password": "usuario123",
+  "rol": "usuario",
+  "estado": "activo",
+  "fecha_creacion": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+}]

@@ -1,0 +1,224 @@
+[{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e430c"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc071"
+  },
+  "codigo_ejemplar": "CP001",
+  "estado": "disponible",
+  "ubicacion": "Estante A1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e430d"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc071"
+  },
+  "codigo_ejemplar": "CP002",
+  "estado": "disponible",
+  "ubicacion": "Estante A1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e430e"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc072"
+  },
+  "codigo_ejemplar": "CP003",
+  "estado": "disponible",
+  "ubicacion": "Estante A2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e430f"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc072"
+  },
+  "codigo_ejemplar": "CP004",
+  "estado": "disponible",
+  "ubicacion": "Estante A2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4310"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc073"
+  },
+  "codigo_ejemplar": "CP005",
+  "estado": "prestado",
+  "ubicacion": "Estante B1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4311"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc073"
+  },
+  "codigo_ejemplar": "CP006",
+  "estado": "disponible",
+  "ubicacion": "Estante B1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4312"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc074"
+  },
+  "codigo_ejemplar": "CP007",
+  "estado": "disponible",
+  "ubicacion": "Estante B2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4313"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc074"
+  },
+  "codigo_ejemplar": "CP008",
+  "estado": "prestado",
+  "ubicacion": "Estante B2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4314"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc075"
+  },
+  "codigo_ejemplar": "CP009",
+  "estado": "disponible",
+  "ubicacion": "Estante C1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4315"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc075"
+  },
+  "codigo_ejemplar": "CP010",
+  "estado": "reservado",
+  "ubicacion": "Estante C1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4316"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc076"
+  },
+  "codigo_ejemplar": "CP011",
+  "estado": "disponible",
+  "ubicacion": "Estante C2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4317"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc076"
+  },
+  "codigo_ejemplar": "CP012",
+  "estado": "mantenimiento",
+  "ubicacion": "Estante C2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4318"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc077"
+  },
+  "codigo_ejemplar": "CP013",
+  "estado": "prestado",
+  "ubicacion": "Estante D1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e4319"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc077"
+  },
+  "codigo_ejemplar": "CP014",
+  "estado": "disponible",
+  "ubicacion": "Estante D1",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e431a"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc078"
+  },
+  "codigo_ejemplar": "CP015",
+  "estado": "disponible",
+  "ubicacion": "Estante D2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b06c70f535473be5e431b"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc078"
+  },
+  "codigo_ejemplar": "CP016",
+  "estado": "prestado",
+  "ubicacion": "Estante D2",
+  "fecha_registro": {
+    "$date": "2026-06-14T00:00:00.000Z"
+  }
+}]

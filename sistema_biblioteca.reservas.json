@@ -1,0 +1,108 @@
+[{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70900"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83df"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc073"
+  },
+  "fecha_reserva": {
+    "$date": "2026-06-20T00:00:00.000Z"
+  },
+  "estado": "activa",
+  "fecha_expiracion": {
+    "$date": "2026-06-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70901"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e2"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc077"
+  },
+  "fecha_reserva": {
+    "$date": "2026-06-21T00:00:00.000Z"
+  },
+  "estado": "activa",
+  "fecha_expiracion": {
+    "$date": "2026-06-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70902"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e4"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc072"
+  },
+  "fecha_reserva": {
+    "$date": "2026-06-22T00:00:00.000Z"
+  },
+  "estado": "activa",
+  "fecha_expiracion": {
+    "$date": "2026-06-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70903"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e0"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc074"
+  },
+  "fecha_reserva": {
+    "$date": "2026-05-10T00:00:00.000Z"
+  },
+  "estado": "completada",
+  "fecha_expiracion": {
+    "$date": "2026-05-17T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70904"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e1"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc075"
+  },
+  "fecha_reserva": {
+    "$date": "2026-05-15T00:00:00.000Z"
+  },
+  "estado": "cancelada",
+  "fecha_expiracion": {
+    "$date": "2026-05-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a3b0d0c37b3010fa2b70905"
+  },
+  "estudiante_id": {
+    "$oid": "6a3b012c0a60bac4bffa83e6"
+  },
+  "libro_id": {
+    "$oid": "6a3b042badb9bc5813fbc078"
+  },
+  "fecha_reserva": {
+    "$date": "2026-04-01T00:00:00.000Z"
+  },
+  "estado": "expirada",
+  "fecha_expiracion": {
+    "$date": "2026-04-08T00:00:00.000Z"
+  }
+}]
